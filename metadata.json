@@ -1,0 +1,5 @@
+{
+  "name": "Excel to SQL Query Tool",
+  "description": "An interactive web application to upload Excel files, load them into an in-memory SQL database, and run queries against the data.",
+  "requestFramePermissions": []
+}
